@@ -47,3 +47,6 @@ build/
 /api-rest/jte-classes/**
 /jte-classes/**
 /env/
+
+### macOS ###
+.DS_Store

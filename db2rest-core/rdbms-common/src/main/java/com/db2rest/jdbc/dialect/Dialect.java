@@ -68,7 +68,7 @@ public abstract class Dialect {
     //TODO use Spring converter
     @Deprecated
     public Object processValue(String value, Class<?> type, String format, String columnTypeName) {
-        //System.out.println("type " + type);
+        
         if (String.class == type) {
             //return "'" + value + "'";
             return value;

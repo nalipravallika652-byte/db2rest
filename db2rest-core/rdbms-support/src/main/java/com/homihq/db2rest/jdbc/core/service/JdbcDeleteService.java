@@ -83,7 +83,7 @@ public class JdbcDeleteService implements DeleteService {
                     null, // No joins in delete operations
                     db2RestConfigProperties.isAutoWrapLikeWildcards()
             );
-            System.out.println("Filter : " + filter);
+            log.debug("Filter : {}", filter);
             Node rootNode = RSQLParserBuilder.newRSQLParser().parse(filter);
 
             String where = rootNode

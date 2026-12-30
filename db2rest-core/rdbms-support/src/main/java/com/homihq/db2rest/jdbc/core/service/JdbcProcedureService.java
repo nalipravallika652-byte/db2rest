@@ -66,7 +66,7 @@ public class JdbcProcedureService implements ProcedureService {
         try {
              return simpleJdbcCall.execute(inParams);
         } catch (InvalidDataAccessApiUsageException ex) {
-            ex.printStackTrace();
+            log.error("Error executing procedure {}", subRoutineName, ex);
             throw new RpcException(subRoutineName, inParams);
         }
     }
